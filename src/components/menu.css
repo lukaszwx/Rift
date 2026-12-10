@@ -1,0 +1,26 @@
+/* Um M angular próprio do RIFT, desenhado em SVG, sem imagens adicionais. */
+.utility.menu-toggle { display:inline-grid; width:48px; height:48px; color:var(--accent); border:1px solid color-mix(in srgb,var(--accent) 30%,transparent); border-radius:3px; transition:background .25s,color .25s; }
+.menu-mark { width:27px; height:29px; overflow:visible; }
+.menu-mark path { fill:currentColor; transition:transform .35s cubic-bezier(.2,.8,.2,1); transform-origin:center; }
+.menu-toggle:hover { background:color-mix(in srgb,var(--accent) 12%,transparent); }
+.menu-toggle:hover .menu-mark path:nth-child(2) { transform:translateY(-3px); }
+.menu-toggle[aria-expanded=true] .menu-mark path:first-child { transform:translateX(-2px) rotate(-8deg); }
+.menu-toggle[aria-expanded=true] .menu-mark path:last-child { transform:translateX(2px) rotate(8deg); }
+html:has(.menu-panel[open]) { overflow:hidden; }
+dialog.menu-panel { position:fixed; inset:0 0 0 auto; margin:0; width:min(620px,100%); height:100dvh; max-height:100dvh; max-width:100vw; padding:clamp(28px,5vw,64px); border:0; border-left:1px solid #b9f83a38; background:radial-gradient(ellipse at 110% 90%,#27441980,transparent 64%),#090d09; color:#f1f3e9; overflow-y:auto; overflow-x:hidden; }
+.menu-panel::backdrop { background:#030703aa; backdrop-filter:blur(5px); }
+.menu-panel::before { content:""; position:absolute; right:-35px; top:14%; width:35%; height:65%; background:linear-gradient(105deg,transparent 0% 25%,#b9f83a08 25% 32%,transparent 32% 48%,#b9f83a08 48% 56%,transparent 56%); pointer-events:none; transform:skewY(-12deg); }
+.menu-panel .menu-top { display:flex; align-items:center; justify-content:space-between; position:relative; margin-bottom:clamp(48px,10dvh,100px); }
+.menu-panel .menu-top .close { position:static; border:1px solid #b9f83a60; color:#b9f83a; width:48px; height:48px; }
+.menu-panel h2#menu-title { font:500 10px/1.5 Inter,Arial,sans-serif; letter-spacing:.22em; margin:0; color:#b9f83a; }
+.menu-panel nav { counter-reset:entry; display:flex; align-items:stretch; gap:0; margin:0; position:relative; }
+.menu-panel nav a { counter-increment:entry; display:flex; align-items:center; gap:18px; padding:20px 0; border-bottom:1px solid #edf1e71c; font:700 clamp(42px,6vw,68px)/1 var(--heading); letter-spacing:-.015em; transition:color .2s; }
+.menu-panel nav a::before { content:"0" counter(entry); font:400 10px/1 Inter,Arial,sans-serif; letter-spacing:.08em; color:#7c8a70; }
+.menu-panel nav a::after { content:""; margin-left:auto; width:13px; height:13px; flex-shrink:0; border-top:2px solid #b9f83a; border-right:2px solid #b9f83a; opacity:0; transform:translate(-8px,5px); transition:opacity .25s,transform .25s; }
+.menu-panel nav a:hover,.menu-panel nav a:focus-visible { color:#b9f83a; }
+.menu-panel nav a:hover::after,.menu-panel nav a:focus-visible::after,.menu-panel nav a[aria-current]::after { opacity:1; transform:none; }
+.menu-panel .menu-footer { margin-top:48px; font-size:9px; line-height:1.8; letter-spacing:.18em; color:#9eac90; }
+.menu-panel .menu-footer span { display:block; color:#b9f83a; margin-top:10px; }
+@media(max-width:400px) { .menu-panel nav a { font-size:42px; gap:12px; } }
+@media(prefers-reduced-motion:reduce) { .menu-mark path,.menu-panel nav a,.menu-panel nav a::after { transition:none; } }
+html[data-motion=minimal] .menu-mark path,html[data-motion=minimal] .menu-panel nav a::after { transition:none; }

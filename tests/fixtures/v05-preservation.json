@@ -1,0 +1,86 @@
+{
+  "pt": {
+    "original": {
+      "homeContent": "98529967f9fbed877105b0e826f67d0cc714aeb29ca0178f071949708a53903f",
+      "detail": "477aae4556dce59abe096ceae6cec7d410b3ec3508dd9d4d1def0a43c9f034ea",
+      "experience": "ecea79dd9da44e246965ac424a0a3ce0c04e66cf6db03c4409b4789a01bb5a3c"
+    },
+    "zero-ultra": {
+      "homeContent": "e3cb1a98b65c5091546e0d52b6a1ba51c3588216c87f41b7a591a41c28e16710",
+      "detail": "f0d75f5be4d04ff3f37194e93f739af66e83345482a78d9b2d533f47f4a3127d",
+      "experience": "033294605d46170103ac0e35c68ca8afb274e5604c8c07bfc3386dfdfefc7cfa"
+    },
+    "mango-loco": {
+      "homeContent": "cbb1b686ab063e68f57206f0dc8cf4cc3e8bc079ea4b83a57256e95ef44c18d8",
+      "detail": "97792338c1c2915c8374d6d757c22e99e224aedaeb9c21ed21d9d5451b16b3a3",
+      "experience": "0a1c1a7fc61adf8718f28c561dabeae11707bceac3eaec35a46cc107c350e94b"
+    },
+    "pipeline-punch": {
+      "homeContent": "2c069e94e6cfbfe607223a8c787fa17d22edae0b384a0ba37677ec514b470f24",
+      "detail": "a08f26ff7c10e9e0d7c4ce1132c47a2d052de6cb819a1d5a8f84b503b9abc5c8",
+      "experience": "6719287c5894ccdc56cbea1034639df835e9103827e201b2f994c053d4891688"
+    },
+    "ultra-paradise": {
+      "homeContent": "3c1af9d2a73780e75f7515e0983ff49ca66a1956c4144032b680e262a6e94db2",
+      "detail": "bf743f65e9e81ff90552716fff952bdb41ebe4666f768a09dc4239c4332d2adb",
+      "experience": "ed5aa97edea29e9b347d30206e3d65ac8d44f0b3307fbca05346995e02f02cef"
+    },
+    "ultra-fiesta-mango": {
+      "homeContent": "5a2220a6ba4bc752c2a46846e6b31b3e1d01b49a10fc32cd047377f7b8f1f6f9",
+      "detail": "bad95692234318fcc0b8633c24dd6af7d07aa472bfd4a74798a2a9884bd9b233",
+      "experience": "65ce47027bcf4cf484de2285d2e687a8a0e0212b282566d5377be92c10760367"
+    },
+    "pacific-punch": {
+      "homeContent": "6b3d59199b09ddfc3378b079cd330b29c770abad57755ebefce99c5e91a891d5",
+      "detail": "a54a346c796ea7626ae29e40978c93a78e4e034518de37083a01a5be7e2f1e0c",
+      "experience": "7a82513009844b4ceb30bad765534ad9367366082bfcb853fdacae36967d68f2"
+    },
+    "ultra-watermelon": {
+      "homeContent": "cb50a023d5733fc49e6c8c449a145563b3b8347c3701e48022297b98e94869d7",
+      "detail": "0ef8fe250c7659711a7a0baa4199cba7f8fd624025df8e9cb4bbd05cfe323379",
+      "experience": "b35fe771d31829697b98bf6c0565a0d600143cf975eeaf8e32a4c3003788c29b"
+    }
+  },
+  "en": {
+    "original": {
+      "homeContent": "ff22125f073c418d5e64199110a116d18f8f8e5f5a290dbf5b2fd9ff9dd6f8e8",
+      "detail": "62ab6602fec33fc019dfca3cb2bdb351314154dcaad470a6e27355f1b505ad83",
+      "experience": "4cfc9cc0e676a96127f3cee07042c47a1c1bb34916ec9b948b4bc03bd9835db6"
+    },
+    "zero-ultra": {
+      "homeContent": "a4f45233a097a77a450747951f1700c44acb4efbdcb92fcab0354c0332703ef8",
+      "detail": "75e2a2bdaaf31ae087625923fe7f4534c9815e798360d9ec55cd54a0b3834afd",
+      "experience": "b08ef4e99aab37eac4f3ccbcafd677fe8365cb14640879679e7f54ccd1e3f3af"
+    },
+    "mango-loco": {
+      "homeContent": "6c5805c0b5cc16cea5c29752c2fe97eac18f5b41b07a3a2a4ac5ca6a708d0ca1",
+      "detail": "aa683721b7ba4fa0feae043ad8fb341d00286d939eb05af94258d3ba6a3b17e5",
+      "experience": "9ad173908b1927ca9e8092f6e51a9215cd42e681f91e829050b886dcc5e72a5b"
+    },
+    "pipeline-punch": {
+      "homeContent": "8b4f4b41ecad70e1cd3facc93c5e4cc1b3c5a099c1dd075537f3acd8f8db82da",
+      "detail": "5a2c83759639185e16e32a3b34a9382dc3b0429dab1ba48d6f356d4bd2d9941a",
+      "experience": "e4a9a7ed97102f698ca7088f22d8e3196a85a22658e9baeb8759bf810ed59581"
+    },
+    "ultra-paradise": {
+      "homeContent": "5e9c369bbe285357692e857f07a5fe56f1931ab5e3b6cf95b838f8d53a6113d3",
+      "detail": "8ba639676fcb77d84416fcbed5c8febd4f7b6946cca1579a8e59aec7a96f7e22",
+      "experience": "826cbf968ba27f544c84ff209c1a4a4232f0ea6da48f5fd29a6fdc2573d2bb09"
+    },
+    "ultra-fiesta-mango": {
+      "homeContent": "c8e08ea2dd284376ea936b9b44206a6235f7f5b47416bdad32bd01d6df9003d1",
+      "detail": "64199570279cff5c85fd1033d4162ed25b4c3f90dda7b680f6fff5bd70d62068",
+      "experience": "9d8e7723995bd11bf0a7c466cad960791f7a406e32886a2e5593863c83bfc058"
+    },
+    "pacific-punch": {
+      "homeContent": "0425ce062ce4256439f5b4d70670e281a6c39ec07ed053ae01e0005f0aacfa60",
+      "detail": "92757dd242a311f29a9b754c614eac2c2ea71dd26917972f39ecbf457f416136",
+      "experience": "8dbfd705b988c9ac9311a8df50c3c6ee6d0c25340a08783829b16d28eb275e8d"
+    },
+    "ultra-watermelon": {
+      "homeContent": "81c02313d1065f890a72edc765287c4755402bc6f2861450bfa14f20f654c050",
+      "detail": "7b94ed5a70722a405322e096514039efebacd052ac3025bf26ebcb252a90c8cd",
+      "experience": "324c59931367fc5778539e483fe7f2c5ae63d6dbd84d5056e4da35c0de243103"
+    }
+  }
+}

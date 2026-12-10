@@ -1,0 +1,38 @@
+{
+  "backgrounds": {
+    "original": "<div class=\"world\" aria-hidden=\"true\"><div class=\"energy-field\"></div><div class=\"rift-cut\"></div><div class=\"light-slit\"></div><div class=\"world-lines\"></div><div class=\"ground\"></div><div class=\"grain\"></div></div>",
+    "zero-ultra": "<div class=\"world\" aria-hidden=\"true\"><div class=\"energy-field\"></div><div class=\"rift-cut\"></div><div class=\"light-slit\"></div><div class=\"world-lines\"></div><div class=\"ground\"></div><div class=\"grain\"></div></div>",
+    "mango-loco": "<div class=\"world\" aria-hidden=\"true\"><div class=\"energy-field\"></div><div class=\"rift-cut\"></div><div class=\"light-slit\"></div><div class=\"world-lines\"></div><div class=\"ground\"></div><div class=\"grain\"></div></div><div class=\"universe-art\" aria-hidden=\"true\"><span class=\"art-one\"></span><span class=\"art-two\"></span><span class=\"art-three\"></span><span class=\"art-four\"></span></div>",
+    "pipeline-punch": "<div class=\"world\" aria-hidden=\"true\"><div class=\"energy-field\"></div><div class=\"rift-cut\"></div><div class=\"light-slit\"></div><div class=\"world-lines\"></div><div class=\"ground\"></div><div class=\"grain\"></div></div><div class=\"universe-art\" aria-hidden=\"true\"><span class=\"art-one\"></span><span class=\"art-two\"></span><span class=\"art-three\"></span><span class=\"art-four\"></span></div>",
+    "ultra-paradise": "<div class=\"world\" aria-hidden=\"true\"><div class=\"energy-field\"></div><div class=\"rift-cut\"></div><div class=\"light-slit\"></div><div class=\"world-lines\"></div><div class=\"ground\"></div><div class=\"grain\"></div></div><div class=\"universe-art\" aria-hidden=\"true\"><span class=\"art-one\"></span><span class=\"art-two\"></span><span class=\"art-three\"></span><span class=\"art-four\"></span></div>",
+    "ultra-fiesta-mango": "<div class=\"world\" aria-hidden=\"true\"><div class=\"energy-field\"></div><div class=\"rift-cut\"></div><div class=\"light-slit\"></div><div class=\"world-lines\"></div><div class=\"ground\"></div><div class=\"grain\"></div></div><div class=\"universe-art\" aria-hidden=\"true\"><span class=\"art-one\"></span><span class=\"art-two\"></span><span class=\"art-three\"></span><span class=\"art-four\"></span></div>",
+    "pacific-punch": "<div class=\"world\" aria-hidden=\"true\"><div class=\"energy-field\"></div><div class=\"rift-cut\"></div><div class=\"light-slit\"></div><div class=\"world-lines\"></div><div class=\"ground\"></div><div class=\"grain\"></div></div><div class=\"universe-art\" aria-hidden=\"true\"><span class=\"art-one\"></span><span class=\"art-two\"></span><span class=\"art-three\"></span><span class=\"art-four\"></span></div>",
+    "ultra-watermelon": "<div class=\"world\" aria-hidden=\"true\"><div class=\"energy-field\"></div><div class=\"rift-cut\"></div><div class=\"light-slit\"></div><div class=\"world-lines\"></div><div class=\"ground\"></div><div class=\"grain\"></div></div><div class=\"universe-art\" aria-hidden=\"true\"><span class=\"art-one\"></span><span class=\"art-two\"></span><span class=\"art-three\"></span><span class=\"art-four\"></span></div>"
+  },
+  "home": {
+    "pt": {
+      "original": "89ae4790dea9ea7472f32a7364df2f8f4a668776a466812d006d0d755930a469",
+      "zero-ultra": "9476faad1f80f35ac67ca3602dbdc48460a2a467930c6a9e583f6c7b36a0ad9b",
+      "mango-loco": "971d7aba275736156b3f691e80f9e57f0b82d31e742cd2566bc25b851ad0e067",
+      "pipeline-punch": "8bf560867f01ea83f9687d355067b78fde4b914a1612cfd63b06fa5b6ed4db6b",
+      "ultra-paradise": "b08cbcd165182f5d3bebb5bf67adbb6582dfbbc125e739e2b97239867e54289d",
+      "ultra-fiesta-mango": "51e17eb6218b1f28c662bfb7305e672cec229577f014a9045850b82c793daf95",
+      "pacific-punch": "2eaa945f7569ac9159b6f41761a0a8dbf731d13f99c20ff11671de10aac54bd6",
+      "ultra-watermelon": "f2b2449ca7cb94ef798925afde7113c3592651e5df5d271ac86e653234e5a7c0"
+    },
+    "en": {
+      "original": "be2f8ee60e0e483a02e26ea7701f18ec285ed3b455847caea4c8ab8e614d0968",
+      "zero-ultra": "6be7a8e56e19d45ad5139838408e40c56500e830ade8f08ec8458f0766e8a8e3",
+      "mango-loco": "c3869e3a7c7d40961fc2676b41dc6307549831693e179f5a7140e5c8240e2a2c",
+      "pipeline-punch": "8e23aa0048c050de5f7931036718fcc1e91984b11a177065af141a1b61f3f1fa",
+      "ultra-paradise": "a526e39c791d3495e28de9410abae3cb5bf454ec59b07c1b57d852201be7775c",
+      "ultra-fiesta-mango": "1445beaa15ff83710e51f31b537b81b0c35cff1a131f11598493e81a14269a7d",
+      "pacific-punch": "501ab2d22a79fdc78daef5d65adf8ae573457bddbc6d42e714628aea0839c38c",
+      "ultra-watermelon": "cdb4f15c39e73690be247ace6b318237e3a92367f6fc14745fee6f8ae1ca1e3c"
+    }
+  },
+  "entry": {
+    "pt": "e23a7d83272a718fa9c3c70473d2bb415848b80475e728698a98e41275e76b28",
+    "en": "a74ec70f14afac5dec17eec12746fdf113d0b5cb728e6acf74a9995c82f57a16"
+  }
+}

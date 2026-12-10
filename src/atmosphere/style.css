@@ -1,0 +1,48 @@
+/* Restrito ao background da Home. Nenhuma regra altera produto, texto ou controles. */
+#hero.living-home > .world, #hero.living-home > .universe-art { display:none; }
+.living-atmosphere { position:absolute; inset:0; z-index:-2; overflow:hidden; pointer-events:none; contain:layout paint; background:var(--paper); }
+.world-scene { position:absolute; inset:0; overflow:hidden; background:var(--scene-base); }
+.scene-picture { position:absolute; inset:0 0 0 var(--scene-frame); display:block; }
+.scene-picture img { display:block; width:100%; height:100%; object-fit:cover; object-position:var(--scene-focal); }
+.scene-reading-veil,.scene-bottom-veil,.scene-light,.scene-environment,.scene-mist { position:absolute; inset:0; }
+.scene-reading-veil { background:linear-gradient(90deg,var(--scene-veil) 0%,color-mix(in srgb,var(--scene-veil) 85%,transparent) 20%,color-mix(in srgb,var(--scene-veil) 55%,transparent) 40%,transparent 70%); opacity:var(--scene-overlay); }
+.scene-bottom-veil { background:linear-gradient(0deg,var(--scene-veil) 0%,transparent 24%),linear-gradient(180deg,var(--scene-veil) 0%,transparent 24%); opacity:.48; }
+.scene-mist { inset:57% -6% 5% 35%; opacity:.08; background:radial-gradient(ellipse,var(--scene-light),transparent 68%); }
+.scene-light { background:radial-gradient(ellipse at 82% 25%,var(--scene-light),transparent 55%); opacity:.035; }
+.scene-environment { opacity:var(--scene-effect); }
+.scene-environment i { position:absolute; left:var(--x); top:var(--y); width:var(--size); height:var(--size); background:var(--scene-light); border-radius:50%; }
+.world-scene[data-effect=petals] .scene-environment i { width:7px; height:3px; border-radius:90% 0; transform:rotate(-25deg); }
+.world-scene[data-effect=rain] .scene-environment i { width:1px; height:32px; border-radius:0; transform:rotate(18deg); }
+.world-scene[data-effect=urban] .scene-environment i { width:12px; height:1px; border-radius:0; }
+.world-scene[data-effect=foam] .scene-mist,.world-scene[data-effect=spray] .scene-mist { inset:48% -5% 4% 35%; opacity:.12; }
+.living-atmosphere[data-quality=balanced] .scene-environment,.living-atmosphere[data-quality=minimal] .scene-environment { display:none; }
+@media(max-width:800px) {
+  .scene-picture { top:31%; bottom:8%; left:0; }
+  .scene-picture img { object-position:var(--scene-mobile-focal); }
+  .scene-reading-veil { background:linear-gradient(180deg,var(--scene-veil) 5%,var(--scene-veil) 24%,transparent 54%),linear-gradient(90deg,var(--scene-veil),transparent 75%); }
+  .scene-bottom-veil { background:linear-gradient(0deg,var(--scene-veil) 5% 14%,transparent 33%); }
+  .scene-environment i:nth-child(n+5) { display:none; }
+  .scene-mist { inset:52% -5% 10% 5%; }
+}
+@media(prefers-reduced-motion:reduce) { .living-atmosphere .scene-environment { display:none; } }
+
+.living-atmosphere[data-limited=true] .scene-environment i:nth-child(n+5) { display:none; }
+
+/* Limpeza solicitada: retira a moldura e os nomes gigantes, sem tocar no rótulo. */
+.hero .product-orbit, .hero .product-echo,
+.hero .world-lines, .hero .grain, .hero .rift-cut, .hero .light-slit { display:none !important; }
+:root[data-motion=full] .living-home .scene-picture { transform:scale(1.02); }
+
+.hero .hero-rail, .hero .universe-bar { border-bottom-color:transparent; }
+.hero .world .ground { border-top-color:transparent; }
+/* Fundos limpos, inclusive em páginas que reutilizam os mundos antigos. */
+.world :is(.world-lines,.grain,.rift-cut,.light-slit) { display:none; }
+.world .ground { border:0; }
+.world-scene, .scene-picture { backface-visibility:hidden; }
+
+/* Motocross ocupa a abertura inteira; proteção localizada na coluna de leitura. */
+.world-scene[data-scene=original] .scene-picture { inset:0; }
+@media(max-width:800px) {
+  .world-scene[data-scene=original] .scene-reading-veil { background:linear-gradient(180deg,#050805d9, #05080575 35%,transparent 67%); }
+  .world-scene[data-scene=original] .scene-bottom-veil { opacity:.5; }
+}

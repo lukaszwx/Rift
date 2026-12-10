@@ -1,0 +1,19 @@
+/* A Home abre espaço para a arte; a página individual mantém o produto em escala editorial. */
+@media(min-width:801px) {
+  #hero.living-home { --home-product-scale:.84; }
+  #hero.living-home.theme-original .product-stage { transform:scale(var(--home-product-scale)); transform-origin:65% 52%; }
+  #hero.living-home.theme-original .hero-copy h1 { font-size:clamp(80px,8.6vw,132px); }
+  .original-entry .entry-landscape img { object-position:36% 47%; }
+  .original-entry .entry-landscape { transform:scale(1.13); }
+}
+#hero .dock-shell { border-radius:10px; padding:6px; background:color-mix(in srgb,var(--paper) 88%,transparent); }
+#hero .dock-item { border-radius:6px; transition:background .2s,border-color .2s; }
+#hero .dock-item[aria-pressed=true] { background:color-mix(in srgb,var(--accent) 14%,transparent); border-color:var(--accent); box-shadow:inset 0 -2px var(--accent); }
+#hero .dock { scrollbar-width:thin; scrollbar-color:var(--accent) color-mix(in srgb,var(--ink) 12%,transparent); }
+@media(max-width:560px) {
+  #hero .dock-shell { width:calc(100% + 12px); margin-left:-6px; padding:5px; }
+  #hero .dock-item { min-width:104px; min-height:62px; padding:5px 8px; }
+  #hero .dock-item>span { font-size:9px; }
+  #hero .dock::-webkit-scrollbar { height:3px; }
+  #hero .dock::-webkit-scrollbar-thumb { background:var(--accent); border-radius:3px; }
+}
