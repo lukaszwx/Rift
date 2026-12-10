@@ -27,6 +27,7 @@ import './components/menu.css';
 import './components/experience-polish.css';
 import './components/interaction-polish.css';
 import './components/hands-on.css';
+import './components/journey.css';
 import { createAtmosphere } from './atmosphere/index.js';
 
 const app = document.querySelector('#app');

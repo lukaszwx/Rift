@@ -1,0 +1,29 @@
+/* A galeria fica disponível sem repetir outra sequência de fotos no scroll. */
+.detail-gallery { padding-top:24px; }
+.detail-gallery summary { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:72px; cursor:pointer; border-top:1px solid var(--border); font:500 16px/1.4 Inter,sans-serif; list-style:none; }
+.detail-gallery summary::-webkit-details-marker { display:none; }
+.detail-gallery summary span { font-size:28px; transition:transform .35s; }
+.detail-gallery[open] summary span { transform:rotate(45deg); }
+.detail-gallery summary:focus-visible { outline:2px solid var(--accent); outline-offset:5px; }
+.detail-gallery .gallery-content { padding-top:32px; }
+.next-world { position:relative; isolation:isolate; overflow:hidden; min-height:340px; background:#080b09; color:#fff; }
+.next-world > .world-scene { position:absolute; inset:0; z-index:-2; pointer-events:none; }
+.next-world::after { content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(0,0,0,.76),rgba(0,0,0,.25)); }
+.next-world-copy { position:relative; max-width:85%; }
+.next-world small { color:#e0e5df; font-size:14px; }
+.next-world strong { transition:transform .6s cubic-bezier(.22,1,.36,1); display:block; }
+.next-world:hover strong { transform:translateX(10px); }
+.editorial-copy>p:not(.product-label) { font-size:16px; line-height:1.8; }
+@media(max-width:600px){.next-world{min-height:280px}.next-world-copy{max-width:95%}.detail-gallery summary{font-size:16px}.editorial-copy>p:not(.product-label){font-size:16px}}
+@media(prefers-reduced-motion:reduce){.next-world strong,.detail-gallery summary span{transition:none}}
+html[data-motion=minimal] .next-world strong,html[data-motion=minimal] .detail-gallery summary span{transition:none}
+/* O produto mantém continuidade espacial nas rotas com reveal imediato. */
+@supports(view-transition-name:rift-product){
+  #scene .product-wrap,.detail-hero:not(.entry-product) .product-wrap { view-transition-name:rift-product; }
+  ::view-transition-group(rift-product){animation-duration:.75s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+  ::view-transition-old(rift-product),::view-transition-new(rift-product){height:100%;object-fit:contain}
+}
+@media(prefers-reduced-motion:reduce){::view-transition-group(rift-product){animation-duration:0s}}
+html[data-motion=minimal]::view-transition-group(rift-product){animation-duration:0s}
+/* A passagem é uma janela para a próxima arte; sem partículas concorrendo. */
+.next-world .scene-environment,.next-world .scene-mist,.next-world .scene-light { display:none; }

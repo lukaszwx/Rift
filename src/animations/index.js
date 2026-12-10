@@ -55,6 +55,13 @@ export function createAnimations(getMotion) {
         gsap.fromTo('.hero:not(.entry-product) .product-wrap', { opacity: .35, y: 18, scale: .99 }, { opacity: 1, y: 0, scale: 1, duration: 1.1, delay:.08, clearProps: 'opacity,transform', ease: 'power3.out' });
         }
         if (document.querySelector('[data-page-enter]')) gsap.fromTo('[data-page-enter]', { opacity: .3, y: 18 }, { opacity: 1, y: 0, duration: .65, clearProps: 'opacity,transform', ease: 'power2.out' });
+        // Une les sections sans imposer de défilement artificiel.
+        gsap.utils.toArray('.editorial-art').forEach(element => {
+          gsap.fromTo(element.querySelector('img, .product-art'), {y:18}, {y:-18,ease:'none',scrollTrigger:{trigger:element,start:'top bottom',end:'bottom top',scrub:.7}});
+        });
+        gsap.utils.toArray('.next-world .scene-picture').forEach(element => {
+          gsap.fromTo(element,{scale:1.08,yPercent:-3},{scale:1,yPercent:3,ease:'none',scrollTrigger:{trigger:element.closest('.next-world'),start:'top bottom',end:'bottom top',scrub:.8}});
+        });
         gsap.utils.toArray('[data-reveal]').forEach(element => {
           gsap.fromTo(element, { opacity: .3, y: 24 }, { opacity: 1, y: 0, duration: .7, clearProps: 'opacity,transform', scrollTrigger: { trigger: element, start: 'top 92%', once: true } });
         });

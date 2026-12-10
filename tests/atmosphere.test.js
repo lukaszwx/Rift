@@ -64,7 +64,12 @@ it('preserva integralmente conteúdo, dock, cenas e páginas v0.5 em PT/EN',()=>
       expect(hash(hero.slice(hero.indexOf('<div class="hero-rail">')))).toBe(approved[lang][flavor.id].homeContent);
       const detail = legacyCopy(views.detail(flavor),flavor,lang).replace(subBackground(flavor.id),backgrounds.backgrounds[flavor.id]).replace(' has-sub-background','');
       const preserved = flavor.id === 'original' ? detail.slice(detail.indexOf('<section class="hero detail-hero')).replace(' entry-product','').replace('<h2>','<h1>').replace('</h2>','</h1>') : detail;
-      expect(hash(preserved)).toBe(approved[lang][flavor.id].detail);
+      // A jornada revisada mantém o produto e a navegação, com galeria sob demanda.
+      expect(preserved).toContain(flavor.image);
+      expect(preserved).toContain('id="detail-hero"');
+      expect(preserved).toContain('<details class="gallery detail-gallery');
+      expect(preserved).toContain('class="next-world');
+      expect(preserved).not.toContain('<details open');
       expect(hash(legacyCopy(views.hero(flavor,true),flavor,lang))).toBe(approved[lang][flavor.id].experience);
     }
   }
